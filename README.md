@@ -1,21 +1,23 @@
-# 🎁 AfroGiftCard — Donate & Give
+# AfroGiftCard
 
-A **charity donation platform** UI where kindness meets technology. Full-screen hero, clear calls-to-action, and a dedicated donation flow.
+## Overview
 
-## ✨ Features
+A charity donation platform interface built with React and Bootstrap. The application provides an immersive landing experience with a dedicated donation flow.
 
-- 🏠 **Immersive hero** — full-screen with impactful messaging
-- ℹ️ **About section** — mission & impact
-- 💝 **Donation page** — dedicated donate flow
-- 🎨 **Bootstrap + custom theme** — dark navbar, green accents
+## Key Features
 
-## 🧱 Tech Stack
+- **Immersive hero:** Full-screen introduction with impactful messaging
+- **Mission section:** About and impact presentation
+- **Donation flow:** Dedicated donation page
+- **Custom styling:** Dark navbar with green accents
 
-- React 19 + Vite
+## Technology Stack
+
+- React 19 with Vite
 - Bootstrap 5
 - React Router 7
 
-## 🚀 Getting Started
+## Getting Started
 
 ```bash
 git clone https://github.com/Tech-Guru19/Afro-Gift-Card.git
@@ -24,6 +26,6 @@ npm install
 npm run dev
 ```
 
-## 👩‍💻 Author
+## Author
 
-**[Obiasogu Esther Chizaram](https://github.com/Tech-Guru19)**
+[Obiasogu Esther Chizaram](https://github.com/Tech-Guru19)
